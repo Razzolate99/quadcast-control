@@ -41,7 +41,3 @@ Protocol adapted from OpenRGB HyperXMicrophoneV2Controller:
 https://gitlab.com/CalcProgrammer1/OpenRGB/-/tree/master/Controllers/HyperXMicrophoneV2Controller
 Original protocol implementation: Morgan Guimard and Logan Phillips.
 Distributed under GPL-3.0-or-later; see LICENSE.txt. No affiliation with HyperX.
-
-RESUME.md is the source of truth for resume wording. It lists what the
-project does, the stack, the OpenRGB attribution, and claims that are not
-verified. Resume tools should follow that file and not infer extra results.
