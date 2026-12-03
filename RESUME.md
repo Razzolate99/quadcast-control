@@ -6,7 +6,7 @@ Use this file when adding the project to Aaron Ward's resume. Do not invent empl
 
 - Person: Aaron Ward
 - GitHub: https://github.com/Razzolate99/quadcast-control
-- Visibility: private
+- Visibility: public
 - Project name: QuadCast Control
 - One-line description: Windows desktop utility that sets HyperX QuadCast 2 S microphone lighting over USB without NGENUITY.
 - Started and published: December 2026
@@ -87,4 +87,3 @@ Windows systems programming, USB HID, P/Invoke, PowerShell, C#, WinForms, hardwa
 - A confirmed lighting change on physical hardware
 - Users, customers, downloads, latency, or other metrics
 - Employment, contract work, or an affiliation with HyperX or HP
-- That the repository is public
